@@ -1,58 +1,32 @@
- ***Hi there I'm Arnab Ghosh (https://www.linkedin.com/in/iamarnabghosh/)*** 👋
- 
-Here are some ideas to get you started:
+# Arnab Ghosh
 
-- 🔭 I’m currently working as a content manager at a SaaS start-up Hiration
-- 🌱 I’m currently learning Full-stack Development, Reactjs, Nextjs, Nodejs, HTML, CSS....
-- 👯 I’m looking to collaborate on different projects....
-- 🤔 I’m looking for help to develop my MERN-stack skills
-- 💬 Read my <a href="https://blog.arnabghosh.me"> blogs <a> on Programming and life
-- ⚡ Fun fact: Let's talk about gaming.
- 
- <br />
-<div align="center"> 
- <img height="150em" alt = "Arnab Ghosh Github Stats" src="https://github-readme-stats.vercel.app/api?username=ghosharnab00&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghosharnab00&layout=compact&langs_count=7&theme=algolia"/>
-</div>
- 
-<br />
- 
-### ***Connect with me :***
+Senior PMM and GTM Generalist at [Zenskar](https://www.zenskar.com/), the AI-native revenue automation platform for order-to-cash. One of the first three marketers there. Based in Bengaluru, India, working with US teams.
 
-<a href="https://www.linkedin.com/in/iamarnabghosh">
-<img src="https://img.shields.io/badge/linkedin%20-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:ghosharnab00@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://twitter.com/arnabghosh_co">
-  <img src="https://logos-world.net/wp-content/uploads/2020/04/Twitter-Logo.png" alt="twitter" style="vertical-align:top; margin:4px; width:50px">
-</a>&nbsp;&nbsp;&nbsp; 
+I build go-to-market from zero for AI-native B2B SaaS: positioning, competitive intelligence, sales enablement, webinars, flagship events and customer stories. On the side, I build small AI workflows with Claude for marketing teams.
 
- <br />
- 
-<div align="left"> 
-  <h1><img src="https://media.giphy.com/media/UvPvsX9oMlMWs/giphy.gif" height="30px"> Languages and tools</h1>
-  <div style="display: inline_block"><br>
-    <img align="center" alt="Arnab-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-    <img align="center" alt="Arnab-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-    <img align="center" alt="Arnab-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-<!--     <img align="center" alt="Isa-Ts" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"> -->
-    <img align="center" alt="Arnab-React" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
-<!--     <img align="center" alt="Isa-Redux" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg"> -->
-    <img align="center" alt="Arnab-Next" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg">
-<!--     <img align="center" alt="Isa-Sass" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg"> -->
-  <img align="center" alt="Arnab-Node" height="30" width="40" src="https://arnabghosh.me/img/logo-nodejs.png">
-   <img align="center" alt="Arnab-Analytics" height="30" width="40" src="https://arnabghosh.me/img/analytics-logo.png">
-   <img align="center" alt="Arnab-Ghost" height="30" width="40" src="https://arnabghosh.me/img/ghost-logo.png">
- </div>
-</div>
-  
-<br />
- 
-![Snake animation](https://github.com/ghosharnab00/ghosharnab00/blob/output/github-contribution-grid-snake.svg)
+**Portfolio, with how every number was counted:** [arnabghosh.work](https://arnabghosh.work)
+**LinkedIn:** [linkedin.com/in/iamarnabghosh](https://www.linkedin.com/in/iamarnabghosh/)
+**Email:** ghosharnab00@gmail.com
 
-<!---
-ghosharnab00/ghosharnab00 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
----><div align="center">
-![](https://komarev.com/ghpvc/?username=ghosharnab00&color=blueviolet&style=flat-square)
-   </div>
+## What I have shipped at Zenskar
+
+- A clickable product tour: 789 contacts, $330K closed-won on 8 deals, $344K open pipeline on 7 deals
+- 10+ comparison and alternatives pages: $95K closed-won on 2 deals, $250K open pipeline on 4 deals
+- A webinar program from zero: 9 webinars, 1,925 registrations
+- CFO Exchange 2025 (238 registrants) and Finance Exchange 2026 (336 registrants, $260K new pipeline), both in San Francisco
+- The $15M Series A launch, with an Axios Pro exclusive and 1,000+ founder DMs
+
+Pipeline figures use HubSpot first-touch attribution and leave out deals with no amount, so they are floors.
+
+## Open source and side projects
+
+| Project | What it is |
+| --- | --- |
+| [personal-gmail-tracker](https://github.com/ghosharnab00/personal-gmail-tracker) | Free, self-hosted Gmail read receipt & link-click tracker (Mailtrack alternative). Chrome MV3 + Cloudflare Worker, zero OAuth. |
+| [first-marketer-kit](https://github.com/ghosharnab00/first-marketer-kit) | Four AI helpers for a company's first marketing jobs, as a Claude Code plugin. Free. |
+| [WindDown](https://github.com/ghosharnab00/WindDown) | A small app that blocks your work apps after hours. Built with Claude Code, open source. |
+| [arnab-portfolio](https://github.com/ghosharnab00/arnab-portfolio) | The source of arnabghosh.work: plain HTML, CSS and JS, no build step. |
+
+## Before Zenskar
+
+Grew the Hiration blog from 20K to 120K monthly visits and SellerApp's organic traffic by 40%. Built and sold analogenie, a small AI writing tool.
